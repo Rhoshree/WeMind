@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WeMind - AI-Powered Misinformation Detection</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="loading-content">
+            <div class="logo-container">
+                <i class="fas fa-shield-alt logo-icon"></i>
+                <h1 class="logo-text">WeMind</h1>
+            </div>
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+            <p class="loading-subtitle">Protecting Digital Truth with AI</p>
+        </div>
+    </div>
+
+    <!-- Landing Page -->
+    <div id="landing-page" class="landing-page hidden">
+        <!-- Cyber Particles -->
+        <div class="cyber-particles">
+            <div class="cyber-particle"></div>
+            <div class="cyber-particle"></div>
+            <div class="cyber-particle"></div>
+            <div class="cyber-particle"></div>
+            <div class="cyber-particle"></div>
+        </div>
+        <!-- Header with Login/Signup -->
+        <header class="landing-header">
+            <div class="header-content">
+                <div class="logo-section">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>WeMind</span>
+                </div>
+                <div class="header-actions">
+                    <button class="theme-toggle" onclick="toggleTheme()" title="Toggle Dark/Light Mode">
+                        <i class="fas fa-moon" id="theme-icon"></i>
+                    </button>
+                    <div class="auth-buttons">
+                        <button class="auth-btn-login" onclick="showLoginModal()">Login</button>
+                        <button class="auth-btn-signup" onclick="showSignupModal()">Sign Up</button>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="hero-landing">
+            <div class="hero-content">
+                <h1 class="hero-title">Protect Your Digital Identity</h1>
+                <p class="hero-subtitle">Advanced AI-powered detection system for misinformation, impersonation, and image misuse across social media platforms.</p>
+                <div class="hero-buttons">
+                    <button class="cta-btn primary" onclick="showLoginModal()">Get Started</button>
+                    <button class="cta-btn secondary" onclick="scrollToFeatures()">Learn More</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="features-section" id="features">
+            <div class="container">
+                <h2 class="section-title">How WeMind Works</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <h3>AI-Powered Analysis</h3>
+                        <p>Real-time detection using advanced machine learning algorithms to identify fake content, deepfakes, and impersonation attempts.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <h3>Real-time Monitoring</h3>
+                        <p>Continuously scan social media platforms for potential threats and provide instant alerts and notifications.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3>Comprehensive Protection</h3>
+                        <p>Coverage across all major social media platforms including Twitter, Facebook, Instagram, LinkedIn, and YouTube.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3>Analytics & Reporting</h3>
+                        <p>Detailed threat analysis, risk assessment, and comprehensive reporting for better decision making.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Workflow Section -->
+        <section class="workflow-section">
+            <div class="container">
+                <h2 class="section-title">Our Process</h2>
+                <div class="workflow-steps">
+                    <div class="workflow-step">
+                        <div class="step-number">1</div>
+                        <h3>Monitor</h3>
+                        <p>Continuously scan social media for potential threats and suspicious activities</p>
+                    </div>
+                    <div class="workflow-step">
+                        <div class="step-number">2</div>
+                        <h3>Analyze</h3>
+                        <p>AI algorithms analyze content for authenticity, manipulation, and credibility</p>
+                    </div>
+                    <div class="workflow-step">
+                        <div class="step-number">3</div>
+                        <h3>Detect</h3>
+                        <p>Identify misinformation, deepfakes, impersonation, and other digital threats</p>
+                    </div>
+                    <div class="workflow-step">
+                        <div class="step-number">4</div>
+                        <h3>Protect</h3>
+                        <p>Take immediate action to mitigate risks and protect your reputation</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section">
+            <div class="container">
+                <h2 class="section-title">Get in Touch</h2>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h3>Email</h3>
+                                <p>support@wemind.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h3>Phone</h3>
+                                <p>+1 (555) 123-4567</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h3>Address</h3>
+                                <p>123 Security Street, Cyber City, CC 12345</p>
+                            </div>
+                        </div>
+                    </div>
+                    <form class="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="contact-name">Name</label>
+                                <input type="text" id="contact-name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-email">Email</label>
+                                <input type="email" id="contact-email" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-subject">Subject</label>
+                            <input type="text" id="contact-subject" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-message">Message</label>
+                            <textarea id="contact-message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="contact-btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="landing-footer">
+            <div class="container">
+                <p>&copy; 2024 WeMind. All rights reserved. Protecting Digital Truth with AI.</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Login Modal -->
+    <div id="login-modal" class="modal hidden">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Login to WeMind</h2>
+                <button class="close-btn" onclick="closeModal('login-modal')">&times;</button>
+            </div>
+            <form id="login-form" class="auth-form">
+                <div class="form-group">
+                    <label for="login-email">Email or Username</label>
+                    <input type="text" id="login-email" placeholder="Enter email or username" required>
+                </div>
+                <div class="form-group">
+                    <label for="login-password">Password</label>
+                    <input type="password" id="login-password" required>
+                </div>
+                <div class="form-group">
+                    <label for="user-type">User Type</label>
+                    <select id="user-type" required>
+                        <option value="user">User</option>
+                        <option value="admin">Admin</option>
+                    </select>
+                </div>
+                <button type="submit" class="auth-btn">Login</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Signup Modal -->
+    <div id="signup-modal" class="modal hidden">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Create Account</h2>
+                <button class="close-btn" onclick="closeModal('signup-modal')">&times;</button>
+            </div>
+            <form id="signup-form" class="auth-form">
+                <div class="form-group">
+                    <label for="signup-name">Full Name</label>
+                    <input type="text" id="signup-name" required>
+                </div>
+                <div class="form-group">
+                    <label for="signup-email">Email</label>
+                    <input type="email" id="signup-email" required>
+                </div>
+                <div class="form-group">
+                    <label for="signup-password">Password</label>
+                    <input type="password" id="signup-password" required>
+                </div>
+                <div class="form-group">
+                    <label for="signup-confirm">Confirm Password</label>
+                    <input type="password" id="signup-confirm" required>
+                </div>
+                <button type="submit" class="auth-btn">Sign Up</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- User Dashboard -->
+    <div id="user-dashboard" class="dashboard hidden">
+        <!-- Cyber Particles -->
+        <div class="cyber-particles">
+            <div class="cyber-particle"></div>
+            <div class="cyber-particle"></div>
+            <div class="cyber-particle"></div>
+            <div class="cyber-particle"></div>
+            <div class="cyber-particle"></div>
+        </div>
+        <nav class="dashboard-nav">
+            <div class="nav-brand">
+                <i class="fas fa-shield-alt"></i>
+                <span>WeMind</span>
+            </div>
+            <div class="nav-links">
+                <a href="#trending" class="nav-link active" data-section="trending">
+                    <i class="fas fa-fire"></i> Trending
+                </a>
+                <a href="#analysis" class="nav-link" data-section="analysis">
+                    <i class="fas fa-chart-bar"></i> Analysis
+                </a>
+                <a href="#user-profile" class="nav-link" data-section="user-profile">
+                    <i class="fas fa-user"></i> Profile
+                </a>
+                <button class="theme-toggle" onclick="toggleTheme()" title="Toggle Dark/Light Mode">
+                    <i class="fas fa-moon" id="theme-icon-dashboard"></i>
+                </button>
+                <button class="logout-btn" onclick="logout()">
+                    <i class="fas fa-sign-out-alt"></i> Logout
+                </button>
+            </div>
+        </nav>
+
+        <main class="dashboard-content">
+            <!-- Trending Section -->
+            <section id="trending" class="dashboard-section active">
+                <div class="section-header">
+                    <h2>Trending Threats</h2>
+                    <p>Latest detected misinformation and impersonation attempts</p>
+                </div>
+                <div class="trending-grid">
+                    <div class="trend-card">
+                        <div class="trend-header">
+                            <span class="trend-type impersonation">Impersonation</span>
+                            <span class="trend-time">2 hours ago</span>
+                        </div>
+                        <h3>Fake CEO Account Detected</h3>
+                        <p>Impersonation attempt targeting major tech company executive</p>
+                        <div class="trend-stats">
+                            <span><i class="fas fa-eye"></i> 1.2K views</span>
+                            <span class="verdict fake"><i class="fas fa-times-circle"></i> FAKE</span>
+                        </div>
+                    </div>
+                    <div class="trend-card">
+                        <div class="trend-header">
+                            <span class="trend-type misinformation">Misinformation</span>
+                            <span class="trend-time">5 hours ago</span>
+                        </div>
+                        <h3>Fake News Article Spreads</h3>
+                        <p>Misleading information about financial markets detected</p>
+                        <div class="trend-stats">
+                            <span><i class="fas fa-eye"></i> 5.8K views</span>
+                            <span class="verdict fake"><i class="fas fa-times-circle"></i> FAKE</span>
+                        </div>
+                    </div>
+                    <div class="trend-card">
+                        <div class="trend-header">
+                            <span class="trend-type deepfake">Deepfake</span>
+                            <span class="trend-time">1 day ago</span>
+                        </div>
+                        <h3>AI-Generated Video Detected</h3>
+                        <p>Manipulated video content targeting political figure</p>
+                        <div class="trend-stats">
+                            <span><i class="fas fa-eye"></i> 12.3K views</span>
+                            <span class="verdict fake"><i class="fas fa-times-circle"></i> FAKE</span>
+                        </div>
+                    </div>
+                    <div class="trend-card">
+                        <div class="trend-header">
+                            <span class="trend-type verified">Verified</span>
+                            <span class="trend-time">3 hours ago</span>
+                        </div>
+                        <h3>Official Company Statement</h3>
+                        <p>Legitimate announcement from verified company account</p>
+                        <div class="trend-stats">
+                            <span><i class="fas fa-eye"></i> 8.9K views</span>
+                            <span class="verdict real"><i class="fas fa-check-circle"></i> REAL</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Analysis Section -->
+            <section id="analysis" class="dashboard-section">
+                <div class="section-header">
+                    <h2>Threat Analysis</h2>
+                    <p>Detailed analysis of detected threats and their impact</p>
+                </div>
+                <div class="analysis-content">
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <h3>Total Threats</h3>
+                            <div class="stat-number">156</div>
+                            <p>This month</p>
+                        </div>
+                        <div class="stat-card">
+                            <h3>Fake Content</h3>
+                            <div class="stat-number">89</div>
+                            <p>57% of total</p>
+                        </div>
+                        <div class="stat-card">
+                            <h3>Response Time</h3>
+                            <div class="stat-number">2.3h</div>
+                            <p>Average</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- User Profile Section -->
+            <section id="user-profile" class="dashboard-section">
+                <div class="section-header">
+                    <h2>My Profile</h2>
+                    <p>Manage your account information and preferences</p>
+                </div>
+                <div class="profile-content">
+                    <div class="profile-card">
+                        <div class="profile-header">
+                            <div class="profile-avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div class="profile-info">
+                                <h3 id="profile-username">Loading...</h3>
+                                <p id="profile-email">Loading...</p>
+                                <span class="profile-role" id="profile-role">Loading...</span>
+                            </div>
+                        </div>
+                        <div class="profile-details">
+                            <div class="detail-item">
+                                <label>Username:</label>
+                                <span id="profile-username-detail">Loading...</span>
+                            </div>
+                            <div class="detail-item">
+                                <label>Email:</label>
+                                <span id="profile-email-detail">Loading...</span>
+                            </div>
+                            <div class="detail-item">
+                                <label>Role:</label>
+                                <span id="profile-role-detail">Loading...</span>
+                            </div>
+                            <div class="detail-item">
+                                <label>Member Since:</label>
+                                <span id="profile-created">Loading...</span>
+                            </div>
+                            <div class="detail-item">
+                                <label>Last Login:</label>
+                                <span id="profile-last-login">Loading...</span>
+                            </div>
+                        </div>
+                        <div class="profile-actions">
+                            <button class="btn-primary" onclick="refreshProfile()">
+                                <i class="fas fa-sync-alt"></i> Refresh Profile
+                            </button>
+                            <button class="btn-secondary" onclick="showEditProfile()">
+                                <i class="fas fa-edit"></i> Edit Profile
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Admin Dashboard -->
+    <div id="admin-dashboard" class="dashboard hidden">
+        <!-- Cyber Particles -->
+        <div class="cyber-particles">
+            <div class="cyber-particle"></div>
+            <div class="cyber-particle"></div>
+            <div class="cyber-particle"></div>
+            <div class="cyber-particle"></div>
+            <div class="cyber-particle"></div>
+        </div>
+        <nav class="dashboard-nav">
+            <div class="nav-brand">
+                <i class="fas fa-shield-alt"></i>
+                <span>WeMind Admin</span>
+            </div>
+            <div class="nav-links">
+                <a href="#vip-profiles" class="nav-link active" data-section="vip-profiles">
+                    <i class="fas fa-user-tie"></i> VIP Profiles
+                </a>
+                <a href="#threats" class="nav-link" data-section="threats">
+                    <i class="fas fa-exclamation-triangle"></i> Threats
+                </a>
+                <a href="#model-analysis" class="nav-link" data-section="model-analysis">
+                    <i class="fas fa-microscope"></i> Model Analysis
+                </a>
+                <a href="#live-tweets" class="nav-link" data-section="live-tweets">
+                    <i class="fab fa-twitter"></i> Live Tweets
+                </a>
+                <a href="#ai-detector" class="nav-link" data-section="ai-detector">
+                    <i class="fas fa-eye"></i> AI Detector
+                </a>
+                <a href="#fake-account-detection" class="nav-link" data-section="fake-account-detection">
+                    <i class="fas fa-user-shield"></i> Fake Account Detection
+                </a>
+                <button class="theme-toggle" onclick="toggleTheme()" title="Toggle Dark/Light Mode">
+                    <i class="fas fa-moon" id="theme-icon-admin"></i>
+                </button>
+                <button class="logout-btn" onclick="logout()">
+                    <i class="fas fa-sign-out-alt"></i> Logout
+                </button>
+            </div>
+        </nav>
+
+        <main class="dashboard-content">
+            <!-- VIP Profiles Section -->
+            <section id="vip-profiles" class="dashboard-section active">
+                <div class="section-header">
+                    <h2>VIP Profiles</h2>
+                    <p>Monitor and protect high-profile individuals and organizations</p>
+                </div>
+                <div class="vip-grid">
+                    <div class="vip-card" onclick="showVIPDetails('Siddaramaiah')">
+                        <div class="vip-avatar">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                        <h3>Siddaramaiah</h3>
+                        <p>CM, Karnataka</p>
+                        <div class="vip-stats">
+                            <span><i class="fas fa-exclamation-triangle"></i> 12 threats</span>
+                            <span><i class="fas fa-shield-alt"></i> Protected</span>
+                        </div>
+                    </div>
+                    <div class="vip-card" onclick="showVIPDetails('Yash')">
+                        <div class="vip-avatar">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                        <h3>Yash</h3>
+                        <p>Actor</p>
+                        <div class="vip-stats">
+                            <span><i class="fas fa-exclamation-triangle"></i> 8 threats</span>
+                            <span><i class="fas fa-shield-alt"></i> Protected</span>
+                        </div>
+                    </div>
+                    <div class="vip-card" onclick="showVIPDetails('sundar-pichai')">
+                        <div class="vip-avatar">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                        <h3>Sundar Pichai</h3>
+                        <p>CEO, Google</p>
+                        <div class="vip-stats">
+                            <span><i class="fas fa-exclamation-triangle"></i> 15 threats</span>
+                            <span><i class="fas fa-shield-alt"></i> Protected</span>
+                        </div>
+                    </div>
+                    <div class="vip-card" onclick="showVIPDetails('tim-cook')">
+                        <div class="vip-avatar">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                        <h3>Tim Cook</h3>
+                        <p>CEO, Apple</p>
+                        <div class="vip-stats">
+                            <span><i class="fas fa-exclamation-triangle"></i> 6 threats</span>
+                            <span><i class="fas fa-shield-alt"></i> Protected</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Threats Section -->
+            <section id="threats" class="dashboard-section">
+                <div class="section-header">
+                    <h2>High-Threat Tweets</h2>
+                    <p>Real-time threats detected from Twitter monitoring</p>
+                </div>
+                <div style="margin-bottom: 0.75rem;">
+                    <button class="btn-primary" id="refresh-threats-btn"><i class="fas fa-sync"></i> Refresh Threats</button>
+                    <span id="threats-status" style="margin-left: 8px; font-size: 0.9rem;"></span>
+                </div>
+                <div id="threats-list" class="trending-grid"></div>
+            </section>
+
+            <!-- Model Analysis Section -->
+            <section id="model-analysis" class="dashboard-section">
+                <div class="section-header">
+                    <h2>Run VIP NLP Model</h2>
+                    <p>Analyze texts using the integrated NLP model</p>
+                </div>
+                <div class="analysis-tool">
+                    <div class="form-group">
+                        <label for="admin-analysis-input">Enter one text per line</label>
+                        <textarea id="admin-analysis-input" rows="6" placeholder="Type or paste texts here...&#10;One entry per line"></textarea>
+                    </div>
+                    <div class="form-actions">
+                        <button id="admin-analyze-btn" class="btn-primary">
+                            <i class="fas fa-play"></i> Analyze
+                        </button>
+                    </div>
+                    <div id="admin-analysis-status" style="margin-top: 0.5rem; font-size: 0.9rem;"></div>
+                    <div id="admin-analysis-results" style="margin-top: 1rem;"></div>
+                </div>
+            </section>
+
+            <!-- Live Tweets Section -->
+            <section id="live-tweets" class="dashboard-section">
+                <div class="section-header">
+                    <h2>Live Twitter Monitoring</h2>
+                    <p>Real-time tweets fetched and analyzed every 5 minutes</p>
+                </div>
+                <div style="margin-bottom: 0.75rem;">
+                    <button class="btn-primary" id="refresh-tweets-btn"><i class="fas fa-sync"></i> Refresh Now</button>
+                    <span id="live-tweets-status" style="margin-left: 8px; font-size: 0.9rem;"></span>
+                </div>
+                <div id="live-tweets-list" class="trending-grid"></div>
+            </section>
+
+            <!-- AI Detector Section -->
+            <section id="ai-detector" class="dashboard-section">
+                <div class="section-header">
+                    <h2>AI Image Detector</h2>
+                    <p>Detect whether images are real or AI-generated using advanced analysis</p>
+                </div>
+                
+                <!-- Detector Status -->
+                <div class="detector-status" id="detector-status">
+                    <div class="status-card">
+                        <h3><i class="fas fa-info-circle"></i> System Status</h3>
+                        <div id="status-details">
+                            <p>Checking system status...</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Image Upload Area -->
+                <div class="upload-section">
+                    <div class="upload-area" id="upload-area">
+                        <div class="upload-content">
+                            <i class="fas fa-cloud-upload-alt upload-icon"></i>
+                            <h3>Upload Image for Analysis</h3>
+                            <p>Drag and drop an image here or click to browse</p>
+                            <p class="upload-formats">Supported formats: JPG, PNG, GIF, BMP, TIFF</p>
+                            <input type="file" id="image-input" accept="image/*" style="display: none;">
+                            <button class="btn-primary" onclick="document.getElementById('image-input').click()">
+                                <i class="fas fa-folder-open"></i> Choose Image
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Analysis Results -->
+                <div class="analysis-results" id="analysis-results" style="display: none;">
+                    <div class="results-header">
+                        <h3><i class="fas fa-chart-bar"></i> Analysis Results</h3>
+                        <button class="btn-secondary" onclick="clearAnalysis()">
+                            <i class="fas fa-times"></i> Clear
+                        </button>
+                    </div>
+                    
+                    <!-- Overall Assessment -->
+                    <div class="overall-assessment" id="overall-assessment">
+                        <div class="assessment-card">
+                            <h4>Overall Assessment</h4>
+                            <div class="assessment-result" id="assessment-result">
+                                <!-- Will be populated by JavaScript -->
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Detailed Analysis -->
+                    <div class="detailed-analysis">
+                        <div class="analysis-tabs">
+                            <button class="tab-btn active" onclick="showAnalysisTab('metadata')">Metadata</button>
+                            <button class="tab-btn" onclick="showAnalysisTab('forensics')">Forensics</button>
+                            <button class="tab-btn" onclick="showAnalysisTab('statistics')">Statistics</button>
+                        </div>
+                        
+                        <div class="tab-content">
+                            <div id="metadata-tab" class="tab-panel active">
+                                <h4>Metadata Analysis</h4>
+                                <div id="metadata-results">
+                                    <!-- Will be populated by JavaScript -->
+                                </div>
+                            </div>
+                            
+                            <div id="forensics-tab" class="tab-panel">
+                                <h4>Image Forensics</h4>
+                                <div id="forensics-results">
+                                    <!-- Will be populated by JavaScript -->
+                                </div>
+                            </div>
+                            
+                            <div id="statistics-tab" class="tab-panel">
+                                <h4>Statistical Analysis</h4>
+                                <div id="statistics-results">
+                                    <!-- Will be populated by JavaScript -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Loading Indicator -->
+                <div class="loading-indicator" id="analysis-loading" style="display: none;">
+                    <div class="loading-spinner"></div>
+                    <p>Analyzing image... This may take a few moments.</p>
+                </div>
+            </section>
+
+            <!-- Fake Account Detection Section -->
+            <section id="fake-account-detection" class="dashboard-section">
+                <div class="section-header">
+                    <h2><i class="fas fa-user-shield"></i> Fake Account Detection</h2>
+                    <p>Detect and analyze potential fake Twitter accounts using AI-powered analysis</p>
+                </div>
+                
+                <!-- Detector Status -->
+                <div class="detector-status" id="fake-account-status">
+                    <div class="status-card">
+                        <h3><i class="fas fa-info-circle"></i> Detector Status</h3>
+                        <div id="fake-account-status-details">
+                            <p>Checking detector status...</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Search Controls -->
+                <div class="search-controls">
+                    <div class="control-group">
+                        <label for="fakeAccountQuery">Search Query:</label>
+                        <input type="text" id="fakeAccountQuery" placeholder="Enter celebrity name or search term">
+                    </div>
+                    
+                    <div class="control-group">
+                        <label for="maxResults">Max Results:</label>
+                        <input type="number" id="maxResults" value="50" min="1" max="100">
+                    </div>
+                    
+                    <button onclick="searchFakeAccounts()" class="btn-primary">
+                        <i class="fas fa-search"></i> Search Accounts
+                    </button>
+                </div>
+
+                <!-- Manual Account Analysis -->
+                <div class="manual-analysis">
+                    <h3><i class="fas fa-user-edit"></i> Manual Account Analysis</h3>
+                    <div class="analysis-form">
+                        <div class="form-group">
+                            <label for="manualUsername">Username:</label>
+                            <input type="text" id="manualUsername" placeholder="@username">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="manualName">Display Name:</label>
+                            <input type="text" id="manualName" placeholder="Display Name">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="manualDescription">Description:</label>
+                            <textarea id="manualDescription" placeholder="Account description/bio"></textarea>
+                        </div>
+                        
+                        <button onclick="analyzeManualAccount()" class="btn-primary">
+                            <i class="fas fa-analyze"></i> Analyze Account
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Analysis Results -->
+                <div class="analysis-results" id="fake-account-results" style="display: none;">
+                    <div class="results-header">
+                        <h3><i class="fas fa-chart-bar"></i> Detection Results</h3>
+                        <button class="btn-secondary" onclick="clearFakeAccountResults()">
+                            <i class="fas fa-times"></i> Clear
+                        </button>
+                    </div>
+                    
+                    <div id="fake-account-results-content">
+                        <!-- Will be populated by JavaScript -->
+                    </div>
+                </div>
+
+                <!-- Loading Indicator -->
+                <div class="loading-indicator" id="fake-account-loading" style="display: none;">
+                    <div class="loading-spinner"></div>
+                    <p>Analyzing accounts... This may take a few moments.</p>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- VIP Details Modal -->
+    <div id="vip-details-modal" class="modal hidden">
+        <div class="modal-content large">
+            <div class="modal-header">
+                <h2 id="vip-name">VIP Profile Details</h2>
+                <button class="close-btn" onclick="closeModal('vip-details-modal')">&times;</button>
+            </div>
+            <div class="vip-details-content">
+                <div class="vip-overview">
+                    <div class="vip-avatar-large">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <div class="vip-info">
+                        <h3 id="vip-full-name">VIP Name</h3>
+                        <p id="vip-position">Position</p>
+                        <div class="vip-metrics">
+                            <div class="metric">
+                                <span class="metric-number" id="threat-count">0</span>
+                                <span class="metric-label">Threats</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-number" id="mention-count">0</span>
+                                <span class="metric-label">Mentions</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-number" id="hashtag-count">0</span>
+                                <span class="metric-label">Hashtags</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="vip-tabs">
+                    <button class="tab-btn active" data-tab="trending">Trending News</button>
+                    <button class="tab-btn" data-tab="hashtags">Hashtags</button>
+                    <button class="tab-btn" data-tab="mentions">Mentions</button>
+                </div>
+
+                <div class="tab-content">
+                    <div id="trending-tab" class="tab-pane active">
+                        <div class="news-list">
+                            <div class="news-item">
+                                <h4>Tech Innovation Announcement</h4>
+                                <p>Latest product launch and company updates</p>
+                                <span class="news-source">Verified Source</span>
+                            </div>
+                            <div class="news-item">
+                                <h4>Company Earnings Report</h4>
+                                <p>Quarterly financial results and projections</p>
+                                <span class="news-source">Official Release</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div id="hashtags-tab" class="tab-pane">
+                        <div class="hashtag-list">
+                            <div class="hashtag-item">
+                                <span class="hashtag">#TechInnovation</span>
+                                <span class="hashtag-count">15.2K</span>
+                            </div>
+                            <div class="hashtag-item">
+                                <span class="hashtag">#FutureOfTech</span>
+                                <span class="hashtag-count">8.7K</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div id="mentions-tab" class="tab-pane">
+                        <div class="mentions-list">
+                            <div class="mention-item">
+                                <div class="mention-avatar">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <div class="mention-content">
+                                    <p>Great innovation from the team! #TechInnovation</p>
+                                    <span class="mention-time">2 hours ago</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

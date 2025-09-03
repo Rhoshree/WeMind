@@ -1,0 +1,51 @@
+account_id,account_age_days,followers_count,following_count,posts_count,verified,has_profile_pic,has_description,description_length,username_length,is_private,text_content,is_fake
+user_000,103,3005,379,461,False,True,True,175,9,True,Weather forecast for the weekend looks promising.,0
+user_001,436,4658,492,130,False,True,True,38,6,True,5G conspiracy theories debunked by experts.,0
+user_002,861,1899,1064,256,False,True,True,169,8,False,Happy to announce our new product launch next week.,0
+user_003,271,7734,1180,4,False,True,True,25,15,True,Just sharing my thoughts on the latest developments in technology.,1
+user_004,107,1267,14,217,False,True,True,98,17,False,You won't believe what doctors don't want you to know about health!,0
+user_005,72,1528,1836,254,False,True,True,49,5,False,Weather forecast for the weekend looks promising.,0
+user_006,701,3556,64,397,False,True,True,152,10,False,Happy to announce our new product launch next week.,0
+user_007,21,3890,1880,358,False,True,True,151,18,False,Weather forecast for the weekend looks promising.,1
+user_008,615,8838,1862,282,True,False,True,12,15,False,Local business celebrates 10 years of success.,0
+user_009,122,5393,520,392,False,True,False,59,12,False,You won't believe what doctors don't want you to know about health!,0
+user_010,467,8792,1367,206,False,True,True,134,19,False,Happy to announce our new product launch next week.,0
+user_011,215,8433,1152,14,False,True,False,56,7,False,Scientists discover new species in Amazon rainforest.,0
+user_012,331,7513,647,345,False,True,True,35,11,False,"Great meeting with the team today, excited about our progress.",0
+user_013,459,2612,1495,41,False,True,True,172,14,False,"Great meeting with the team today, excited about our progress.",0
+user_014,88,7041,1086,379,False,True,True,19,3,False,Happy to announce our new product launch next week.,0
+user_015,373,9555,1162,460,False,True,True,64,3,True,Weather forecast for the weekend looks promising.,0
+user_016,100,6235,1522,178,False,True,False,7,17,True,You won't believe what doctors don't want you to know about health!,0
+user_017,872,5486,592,62,False,True,True,143,4,True,"Great meeting with the team today, excited about our progress.",0
+user_018,664,7099,391,351,False,True,True,141,18,True,You won't believe what doctors don't want you to know about health!,0
+user_019,131,9670,1698,230,False,False,True,114,10,True,"Great meeting with the team today, excited about our progress.",0
+user_020,662,775,418,240,False,True,True,142,15,False,Local business celebrates 10 years of success.,0
+user_021,309,8226,288,51,True,True,True,91,3,True,Weather forecast for the weekend looks promising.,0
+user_022,770,3152,378,95,False,False,False,97,18,False,Local business celebrates 10 years of success.,0
+user_023,344,1585,1796,387,False,False,True,65,9,False,"Great meeting with the team today, excited about our progress.",0
+user_024,492,3943,1513,221,False,True,True,31,7,True,Scientists discover new species in Amazon rainforest.,0
+user_025,414,7555,230,484,False,True,False,190,5,False,Scientists discover new species in Amazon rainforest.,0
+user_026,806,3073,1017,406,False,True,True,85,14,True,Local business celebrates 10 years of success.,0
+user_027,386,1021,40,230,False,True,False,50,18,True,Scientists discover new species in Amazon rainforest.,0
+user_028,192,3843,1051,236,False,True,True,152,7,False,"Great meeting with the team today, excited about our progress.",0
+user_029,956,7989,134,142,False,True,True,185,16,False,Happy to announce our new product launch next week.,0
+user_030,277,9692,200,170,False,True,True,62,7,False,Local business celebrates 10 years of success.,0
+user_031,161,6873,1863,28,True,True,False,189,17,False,BREAKING: Secret government documents reveal shocking truth!,0
+user_032,460,5675,779,35,False,True,True,124,19,False,Weather forecast for the weekend looks promising.,0
+user_033,314,161,929,12,False,True,True,149,16,True,Scientists discover new species in Amazon rainforest.,0
+user_034,22,4297,1056,159,False,False,True,57,7,True,Scientists discover new species in Amazon rainforest.,1
+user_035,253,995,1071,326,False,True,True,57,14,False,Just sharing my thoughts on the latest developments in technology.,0
+user_036,748,7629,502,186,False,True,True,85,18,False,5G conspiracy theories debunked by experts.,0
+user_037,857,9467,406,242,False,True,True,48,18,False,Local business celebrates 10 years of success.,0
+user_038,561,1016,1597,85,False,True,True,179,9,False,Miracle cure discovered in ancient herbal medicine!,0
+user_039,475,7869,1751,283,True,False,False,169,6,False,Scientists discover new species in Amazon rainforest.,0
+user_040,59,6439,804,65,False,False,False,69,3,False,Weather forecast for the weekend looks promising.,0
+user_041,511,7892,98,169,False,True,True,14,7,False,BREAKING: Secret government documents reveal shocking truth!,0
+user_042,682,6863,683,44,False,True,True,53,12,False,Scientists discover new species in Amazon rainforest.,0
+user_043,476,7916,1895,61,False,True,True,187,7,False,BREAKING: Secret government documents reveal shocking truth!,0
+user_044,700,8529,725,440,False,True,True,100,6,False,"Great meeting with the team today, excited about our progress.",0
+user_045,976,878,1570,133,False,False,True,7,4,False,"Great meeting with the team today, excited about our progress.",0
+user_046,783,9268,960,283,False,True,True,52,12,False,5G conspiracy theories debunked by experts.,0
+user_047,190,4887,1762,27,False,True,True,59,3,True,Happy to announce our new product launch next week.,0
+user_048,958,4859,612,107,False,True,False,107,7,False,Miracle cure discovered in ancient herbal medicine!,0
+user_049,687,6331,1966,43,False,True,True,4,15,False,Just sharing my thoughts on the latest developments in technology.,0

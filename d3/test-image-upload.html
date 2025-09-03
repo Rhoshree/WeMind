@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Upload Test</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .upload-area {
+            border: 2px dashed #ccc;
+            border-radius: 8px;
+            padding: 40px;
+            text-align: center;
+            cursor: pointer;
+            margin: 20px 0;
+            transition: border-color 0.3s;
+        }
+        .upload-area:hover {
+            border-color: #007bff;
+        }
+        .upload-area.dragover {
+            border-color: #007bff;
+            background-color: #f8f9fa;
+        }
+        .btn-primary {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 10px;
+        }
+        .btn-primary:hover {
+            background-color: #0056b3;
+        }
+        .results {
+            margin-top: 20px;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            background-color: #f9f9f9;
+        }
+        .loading {
+            display: none;
+            color: #007bff;
+        }
+        .error {
+            color: #dc3545;
+        }
+        .success {
+            color: #28a745;
+        }
+    </style>
+</head>
+<body>
+    <h1>🧪 Image Upload Test</h1>
+    <p>This page tests the image upload functionality independently.</p>
+    
+    <div class="upload-area" id="upload-area">
+        <h3>📁 Click to Upload Image</h3>
+        <p>or drag and drop an image file here</p>
+        <input type="file" id="image-input" accept="image/*" style="display: none;">
+        <button class="btn-primary" onclick="document.getElementById('image-input').click()">
+            Choose Image
+        </button>
+    </div>
+    
+    <div class="loading" id="loading">
+        <p>🔄 Analyzing image...</p>
+    </div>
+    
+    <div class="results" id="results" style="display: none;">
+        <h3>📊 Analysis Results</h3>
+        <div id="results-content"></div>
+    </div>
+    
+    <div class="results" id="debug-info" style="display: none;">
+        <h3>🐛 Debug Information</h3>
+        <div id="debug-content"></div>
+    </div>
+    
+    <script>
+        const API_BASE_URL = 'http://localhost:4000/api';
+        let authToken = null;
+        
+        // Simulate login for testing
+        async function simulateLogin() {
+            try {
+                const response = await fetch(`${API_BASE_URL}/auth/login`, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({ 
+                        identifier: 'admin1', 
+                        password: 'Admin1#Strong' 
+                    })
+                });
+                
+                if (response.ok) {
+                    const data = await response.json();
+                    authToken = data.token;
+                    console.log('Login successful, token:', authToken);
+                    return true;
+                } else {
+                    throw new Error('Login failed');
+                }
+            } catch (error) {
+                console.error('Login error:', error);
+                return false;
+            }
+        }
+        
+        // Setup image upload
+        function setupImageUpload() {
+            const uploadArea = document.getElementById('upload-area');
+            const imageInput = document.getElementById('image-input');
+            
+            if (!uploadArea || !imageInput) {
+                console.error('Upload elements not found');
+                return;
+            }
+            
+            // Click to upload
+            uploadArea.addEventListener('click', () => {
+                imageInput.click();
+            });
+            
+            // File input change
+            imageInput.addEventListener('change', (e) => {
+                if (e.target.files.length > 0) {
+                    handleImageUpload(e.target.files[0]);
+                }
+            });
+            
+            // Drag and drop
+            uploadArea.addEventListener('dragover', (e) => {
+                e.preventDefault();
+                uploadArea.classList.add('dragover');
+            });
+            
+            uploadArea.addEventListener('dragleave', () => {
+                uploadArea.classList.remove('dragover');
+            });
+            
+            uploadArea.addEventListener('drop', (e) => {
+                e.preventDefault();
+                uploadArea.classList.remove('dragover');
+                
+                const files = e.dataTransfer.files;
+                if (files.length > 0 && files[0].type.startsWith('image/')) {
+                    handleImageUpload(files[0]);
+                } else {
+                    showError('Please select a valid image file');
+                }
+            });
+            
+            console.log('Image upload setup completed');
+        }
+        
+        // Handle image upload
+        async function handleImageUpload(file) {
+            console.log('Starting image upload for:', file.name);
+            
+            if (!authToken) {
+                const loginSuccess = await simulateLogin();
+                if (!loginSuccess) {
+                    showError('Failed to login. Please check if the server is running.');
+                    return;
+                }
+            }
+            
+            // Validate file
+            if (!file.type.startsWith('image/')) {
+                showError('Please select a valid image file');
+                return;
+            }
+            
+            if (file.size > 10 * 1024 * 1024) {
+                showError('Image file is too large. Maximum size is 10MB');
+                return;
+            }
+            
+            // Show loading
+            showLoading(true);
+            hideResults();
+            
+            try {
+                // Create form data
+                const formData = new FormData();
+                formData.append('image', file);
+                
+                console.log('Sending image to server...');
+                
+                // Upload and analyze
+                const response = await fetch(`${API_BASE_URL}/admin/analyze-image`, {
+                    method: 'POST',
+                    headers: {
+                        'Authorization': `Bearer ${authToken}`
+                    },
+                    body: formData
+                });
+                
+                console.log('Server response status:', response.status);
+                
+                if (!response.ok) {
+                    const errorData = await response.json();
+                    throw new Error(errorData.error || 'Failed to analyze image');
+                }
+                
+                const result = await response.json();
+                console.log('Analysis result received:', result);
+                
+                displayResults(result);
+                showSuccess('Image analysis completed successfully!');
+                
+            } catch (error) {
+                console.error('Error analyzing image:', error);
+                showError(`Analysis failed: ${error.message}`);
+            } finally {
+                showLoading(false);
+            }
+        }
+        
+        // Display results
+        function displayResults(result) {
+            const resultsDiv = document.getElementById('results');
+            const contentDiv = document.getElementById('results-content');
+            
+            if (result.analysis && result.analysis.overall) {
+                const overall = result.analysis.overall;
+                const score = Math.round((overall.overall_score || 0) * 100);
+                
+                let badgeClass = 'likely-real';
+                let badgeText = 'LIKELY REAL IMAGE';
+                
+                if (overall.overall_score > 0.8) {
+                    badgeClass = 'high-risk';
+                    badgeText = 'HIGH AI PROBABILITY';
+                } else if (overall.overall_score > 0.6) {
+                    badgeClass = 'moderate-risk';
+                    badgeText = 'MODERATE AI PROBABILITY';
+                } else if (overall.overall_score > 0.3) {
+                    badgeClass = 'low-risk';
+                    badgeText = 'LOW AI PROBABILITY';
+                }
+                
+                contentDiv.innerHTML = `
+                    <div class="assessment-badge ${badgeClass}">${badgeText}</div>
+                    <div class="assessment-score">${score}%</div>
+                    <p><strong>Confidence:</strong> ${Math.round((overall.confidence || 0) * 100)}%</p>
+                    <p><strong>Message:</strong> ${result.analysis.message || 'Analysis completed'}</p>
+                `;
+            } else {
+                contentDiv.innerHTML = '<p>Analysis completed but no detailed results available.</p>';
+            }
+            
+            resultsDiv.style.display = 'block';
+        }
+        
+        // Utility functions
+        function showLoading(show) {
+            document.getElementById('loading').style.display = show ? 'block' : 'none';
+        }
+        
+        function hideResults() {
+            document.getElementById('results').style.display = 'none';
+        }
+        
+        function showError(message) {
+            const debugDiv = document.getElementById('debug-info');
+            const debugContent = document.getElementById('debug-content');
+            debugContent.innerHTML = `<p class="error">❌ ${message}</p>`;
+            debugDiv.style.display = 'block';
+        }
+        
+        function showSuccess(message) {
+            const debugDiv = document.getElementById('debug-info');
+            const debugContent = document.getElementById('debug-content');
+            debugContent.innerHTML = `<p class="success">✅ ${message}</p>`;
+            debugDiv.style.display = 'block';
+        }
+        
+        // Initialize when page loads
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('Page loaded, setting up image upload...');
+            setupImageUpload();
+        });
+    </script>
+</body>
+</html>

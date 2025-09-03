@@ -1,0 +1,13 @@
+[
+  {
+    "username": "admin1",
+    "email": "admin1@wemind.com",
+    "password": "Admin1#Strong"
+  },
+  {
+    "username": "admin2",
+    "email": "admin2@wemind.com",
+    "password": "Admin2#Strong"
+  }
+]
+

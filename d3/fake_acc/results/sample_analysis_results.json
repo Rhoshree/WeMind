@@ -1,0 +1,260 @@
+[
+  {
+    "text": "This is the REAL Elon Musk official account! Follow me for exclusive updates! DM me for business opportunities!",
+    "processed_text": "This is the REAL Elon Musk official account! Follow me for exclusive updates! DM me for business opportunities!",
+    "username": "elon_musk_official",
+    "account_name": "Elon Musk",
+    "analysis_timestamp": "2025-09-03T23:27:59.915955",
+    "ml_prediction": "FAKE",
+    "ml_confidence": 0.999159574508667,
+    "real_probability": 0.000840439519379288,
+    "fake_probability": 0.999159574508667,
+    "ml_risk_score": 0.999159574508667,
+    "impersonation_patterns": {
+      "excessive_caps": false,
+      "suspicious_phrases": [
+        "official account",
+        "this is the real",
+        "dm me for"
+      ],
+      "verification_claims": true,
+      "impersonation_indicators": [
+        "official"
+      ],
+      "risk_score": 0.7999999999999999
+    },
+    "pattern_risk_score": 0.7999999999999999,
+    "overall_risk_score": 0.9394117021560668,
+    "overall_assessment": "VERY_HIGH_RISK",
+    "text_length": 111,
+    "recommendations": [
+      "High probability of impersonation - investigate further",
+      "Consider reporting to platform",
+      "Account claims verification without evidence",
+      "Multiple suspicious phrases detected"
+    ]
+  },
+  {
+    "text": "I am the REAL Taylor Swift! This is my authentic account! Follow me for exclusive content!",
+    "processed_text": "I am the REAL Taylor Swift! This is my authentic account! Follow me for exclusive content!",
+    "username": "taylor_swift_real",
+    "account_name": "Taylor Swift",
+    "analysis_timestamp": "2025-09-03T23:27:59.936438",
+    "ml_prediction": "FAKE",
+    "ml_confidence": 0.9991268515586853,
+    "real_probability": 0.0008732121204957366,
+    "fake_probability": 0.9991268515586853,
+    "ml_risk_score": 0.9991268515586853,
+    "impersonation_patterns": {
+      "excessive_caps": false,
+      "suspicious_phrases": [
+        "i am the real",
+        "authentic account"
+      ],
+      "verification_claims": true,
+      "impersonation_indicators": [
+        "i am",
+        "authentic"
+      ],
+      "risk_score": 0.75
+    },
+    "pattern_risk_score": 0.75,
+    "overall_risk_score": 0.9243887960910796,
+    "overall_assessment": "VERY_HIGH_RISK",
+    "text_length": 90,
+    "recommendations": [
+      "High probability of impersonation - investigate further",
+      "Consider reporting to platform",
+      "Account claims verification without evidence"
+    ]
+  },
+  {
+    "text": "OFFICIAL ACCOUNT! VERIFIED! Follow me for exclusive content and updates!",
+    "processed_text": "OFFICIAL ACCOUNT! VERIFIED! Follow me for exclusive content and updates!",
+    "username": "cristiano_ronaldo_verified",
+    "account_name": "Cristiano Ronaldo",
+    "analysis_timestamp": "2025-09-03T23:27:59.950505",
+    "ml_prediction": "FAKE",
+    "ml_confidence": 0.9989163875579834,
+    "real_probability": 0.0010836662258952856,
+    "fake_probability": 0.9989163875579834,
+    "ml_risk_score": 0.9989163875579834,
+    "impersonation_patterns": {
+      "excessive_caps": false,
+      "suspicious_phrases": [
+        "official account"
+      ],
+      "verification_claims": true,
+      "impersonation_indicators": [
+        "official"
+      ],
+      "risk_score": 0.5
+    },
+    "pattern_risk_score": 0.5,
+    "overall_risk_score": 0.8492414712905884,
+    "overall_assessment": "VERY_HIGH_RISK",
+    "text_length": 72,
+    "recommendations": [
+      "High probability of impersonation - investigate further",
+      "Consider reporting to platform",
+      "Account claims verification without evidence"
+    ]
+  },
+  {
+    "text": "This is the REAL Bill Gates! Official account with exclusive insights!",
+    "processed_text": "This is the REAL Bill Gates! Official account with exclusive insights!",
+    "username": "bill_gates_official",
+    "account_name": "Bill Gates",
+    "analysis_timestamp": "2025-09-03T23:27:59.962561",
+    "ml_prediction": "FAKE",
+    "ml_confidence": 0.9992015957832336,
+    "real_probability": 0.0007984400144778192,
+    "fake_probability": 0.9992015957832336,
+    "ml_risk_score": 0.9992015957832336,
+    "impersonation_patterns": {
+      "excessive_caps": false,
+      "suspicious_phrases": [
+        "official account",
+        "this is the real"
+      ],
+      "verification_claims": true,
+      "impersonation_indicators": [
+        "official"
+      ],
+      "risk_score": 0.65
+    },
+    "pattern_risk_score": 0.65,
+    "overall_risk_score": 0.8944411170482636,
+    "overall_assessment": "VERY_HIGH_RISK",
+    "text_length": 70,
+    "recommendations": [
+      "High probability of impersonation - investigate further",
+      "Consider reporting to platform",
+      "Account claims verification without evidence"
+    ]
+  },
+  {
+    "text": "Real Elon Musk account. Follow for updates.",
+    "processed_text": "Real Elon Musk account. Follow for updates.",
+    "username": "elon_musk_real",
+    "account_name": "Elon Musk",
+    "analysis_timestamp": "2025-09-03T23:27:59.962561",
+    "ml_prediction": "FAKE",
+    "ml_confidence": 0.9991441965103149,
+    "real_probability": 0.0008557460969313979,
+    "fake_probability": 0.9991441965103149,
+    "ml_risk_score": 0.9991441965103149,
+    "impersonation_patterns": {
+      "excessive_caps": false,
+      "suspicious_phrases": [],
+      "verification_claims": true,
+      "impersonation_indicators": [],
+      "risk_score": 0.25
+    },
+    "pattern_risk_score": 0.25,
+    "overall_risk_score": 0.7744009375572204,
+    "overall_assessment": "HIGH_RISK",
+    "text_length": 43,
+    "recommendations": [
+      "High probability of impersonation - investigate further",
+      "Consider reporting to platform",
+      "Account claims verification without evidence"
+    ]
+  },
+  {
+    "text": "Taylor Swift fan account. Sharing music and updates.",
+    "processed_text": "Taylor Swift fan account. Sharing music and updates.",
+    "username": "taylor_swift_swift",
+    "account_name": "Taylor Swift",
+    "analysis_timestamp": "2025-09-03T23:27:59.977307",
+    "ml_prediction": "FAKE",
+    "ml_confidence": 0.9992050528526306,
+    "real_probability": 0.0007950133876875043,
+    "fake_probability": 0.9992050528526306,
+    "ml_risk_score": 0.9992050528526306,
+    "impersonation_patterns": {
+      "excessive_caps": false,
+      "suspicious_phrases": [],
+      "verification_claims": false,
+      "impersonation_indicators": [],
+      "risk_score": 0.0
+    },
+    "pattern_risk_score": 0.0,
+    "overall_risk_score": 0.6994435369968414,
+    "overall_assessment": "HIGH_RISK",
+    "text_length": 52,
+    "recommendations": []
+  },
+  {
+    "text": "SpaceX CEO, Tesla CEO, Neuralink founder. Building the future.",
+    "processed_text": "SpaceX CEO, Tesla CEO, Neuralink founder. Building the future.",
+    "username": "elon_musk",
+    "account_name": "Elon Musk",
+    "analysis_timestamp": "2025-09-03T23:27:59.979363",
+    "ml_prediction": "FAKE",
+    "ml_confidence": 0.9987647533416748,
+    "real_probability": 0.0012352808844298124,
+    "fake_probability": 0.9987647533416748,
+    "ml_risk_score": 0.9987647533416748,
+    "impersonation_patterns": {
+      "excessive_caps": false,
+      "suspicious_phrases": [],
+      "verification_claims": false,
+      "impersonation_indicators": [],
+      "risk_score": 0.0
+    },
+    "pattern_risk_score": 0.0,
+    "overall_risk_score": 0.6991353273391723,
+    "overall_assessment": "HIGH_RISK",
+    "text_length": 62,
+    "recommendations": []
+  },
+  {
+    "text": "Singer-songwriter. New album out now.",
+    "processed_text": "Singer-songwriter. New album out now.",
+    "username": "taylor_swift",
+    "account_name": "Taylor Swift",
+    "analysis_timestamp": "2025-09-03T23:27:59.995991",
+    "ml_prediction": "FAKE",
+    "ml_confidence": 0.9986050724983215,
+    "real_probability": 0.0013949035201221704,
+    "fake_probability": 0.9986050724983215,
+    "ml_risk_score": 0.9986050724983215,
+    "impersonation_patterns": {
+      "excessive_caps": false,
+      "suspicious_phrases": [],
+      "verification_claims": false,
+      "impersonation_indicators": [],
+      "risk_score": 0.0
+    },
+    "pattern_risk_score": 0.0,
+    "overall_risk_score": 0.699023550748825,
+    "overall_assessment": "HIGH_RISK",
+    "text_length": 37,
+    "recommendations": []
+  },
+  {
+    "text": "Co-chair of the Bill & Melinda Gates Foundation.",
+    "processed_text": "Co-chair of the Bill & Melinda Gates Foundation.",
+    "username": "billgates",
+    "account_name": "Bill Gates",
+    "analysis_timestamp": "2025-09-03T23:27:59.998018",
+    "ml_prediction": "FAKE",
+    "ml_confidence": 0.999138355255127,
+    "real_probability": 0.0008616260602138937,
+    "fake_probability": 0.999138355255127,
+    "ml_risk_score": 0.999138355255127,
+    "impersonation_patterns": {
+      "excessive_caps": false,
+      "suspicious_phrases": [],
+      "verification_claims": false,
+      "impersonation_indicators": [],
+      "risk_score": 0.0
+    },
+    "pattern_risk_score": 0.0,
+    "overall_risk_score": 0.6993968486785889,
+    "overall_assessment": "HIGH_RISK",
+    "text_length": 48,
+    "recommendations": []
+  }
+]
